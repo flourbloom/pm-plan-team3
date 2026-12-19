@@ -1,12 +1,17 @@
-ITPM Lab 5 - Task Breakdown
+# ITPM Lab 5 - Task Breakdown
 
-* [ ] 1.Task 1 (activity-list.csv, milestones.csv): Ratana (no blocker)
-* [ ] 2. Task 2 (estimates.csv): Vathanak (blocked by Task 1)
-* [ ] 3. Task 3 (network.md, cpm-table.csv, critical-path.md): Seavhong (blocked by Task 1 & Task 2)
-* [ ] 4. Task 4 (schedule.pod, gantt, histograms, levelling-notes.md): Lyda (blocked by Task 3)
-* [ ] 5. Task 5 (burnup.md): Vathanak (no blocker)
-* [ ] 6. Task 5 (sprint-plan.md): Vathanak (blocked by Task 3)
-* [ ] 7. Task 5 (schedule-management-plan.md): Ratana (blocked by Task 1 & Task 2)
-* [ ] 8. Task 5 (baseline.csv, variance-report.md): Lyda (blocked by Task 4)
-* [ ] 9. Challenge (compression.csv, monte-carlo.csv, memo.md): Seavhong (blocked by Task 3)
-* [ ] 10. Task 5 + Submit (README.md, final check, MR): Ratana (blocked by all Task 5 & Challenge)
+### Task 1–4
+- [X] **T1** · Ratana · `activity-list.csv`, `milestones.csv` _(no blocker)_
+- [X] **T2** · Vathanak · `estimates.csv` _(needs T1)_
+- [X] **T3** · Seavhong · `network.md`, `cpm-table.csv`, `critical-path.md` _(needs T1, T2)_
+- [ ] **T4** · Lyda · `schedule.pod`, gantt, histograms, `levelling-notes.md` _(needs T3)_
+
+### Task 5
+- [ ] **T5.1** · Vathanak · `burnup.md` _(no blocker)_
+- [ ] **T5.2** · Vathanak · `sprint-plan.md` _(needs T3)_
+- [ ] **T5.3** · Ratana · `schedule-management-plan.md` _(needs T1, T2)_
+- [ ] **T5.4** · Lyda · `baseline.csv`, `variance-report.md` _(needs T4)_
+- [ ] **T5.5** · Ratana · `README.md`, final check, MR _(needs all)_
+
+### Challenge
+- [X] **CH** · Seavhong · `compression.csv`, `monte-carlo.csv`, `memo.md` _(needs T3)_
