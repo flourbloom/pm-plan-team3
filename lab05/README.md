@@ -1,4 +1,3 @@
-
 # Lab-05: Activity list, network diagram, critical path and Gantt chart
 
 Turns the Lab-04 work packages of the Realtime Quiz project into a schedule, with the pilot planned for week 14.
@@ -24,6 +23,7 @@ Turns the Lab-04 work packages of the Realtime Quiz project into a schedule, wit
 | `variance-report.md`          | Variances after the simulated slip and proposal              |
 | `schedule-management-plan.md` | Method, reserve, thresholds, reporting and baseline changes  |
 | `checklist.md`                | Task checklist and dependency flow                           |
+| `check.py`                    | Self-check validation script for `activity-list.csv`       |
 | `README.md`                   | This file                                                    |
 | `challenge/compression.csv`   | Crash and fast-track analysis                                |
 | `challenge/monte-carlo.csv`   | 10 simulation runs                                           |
@@ -69,4 +69,4 @@ The current baseline does **not** meet the week 14 pilot target. A re-baseline o
 | 7  | Task 5            | `schedule-management-plan.md`                                     | Pav Ratana       |
 | 8  | Task 5            | `baseline.csv`, `variance-report.md`                            | Kiv Sovannlyda   |
 | 9  | Challenge         | `compression.csv`, `monte-carlo.csv`, `memo.md`               | Chea Seavhong    |
-| 10 | Task 5 and submit | `README.md`, final check, merge request                           | Pav Ratana       |
+| 10 | Task 5 and submit | `README.md`                                                       | Pav Ratana       |

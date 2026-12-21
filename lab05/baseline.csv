@@ -1,27 +1,27 @@
-id,name,phase,duration_days,start,finish,predecessors,resources,is_milestone
-A01,Write and obtain approval for the project charter,1 Plan,4,2026-09-28,2026-10-01,,Lecturer,false
-A02,Prepare the integrated project plan and schedule baseline,1 Plan,5,2026-10-02,2026-10-08,A01,Lecturer;S1;S2;S3;S4,false
-M1,Plan approved,1 Plan,0,2026-10-08,2026-10-08,A02,,true
-A03,Configure the source repository and continuous integration pipeline,2 Build,3,2026-10-09,2026-10-13,A02,S2,false
-A04,Design the database schema and create versioned migrations,2 Build,6,2026-10-14,2026-10-21,A03,S1,false
-A05,Implement user registration login and role-based authentication,2 Build,7,2026-10-22,2026-10-30,A04,S3,false
-A06,Implement quiz creation and question management REST endpoints,2 Build,5,2026-10-22,2026-10-28,A04,S2,false
-A07,Build the quiz editor pages against the agreed API contract,2 Build,6,2026-10-27,2026-11-03,A06SS+3d,S4,false
-A08,Design the live-session state machine and event contracts,2 Build,3,2026-10-22,2026-10-26,A04,S1,false
-A09,Implement SessionRegistry and joining sessions by six-character code,2 Build,5,2026-10-27,2026-11-02,A08,S1,false
-A10,Implement authoritative question opening closing and server-side timer,2 Build,7,2026-11-03,2026-11-11,A09,S1,false
-A11,Implement the WebSocket client library and STOMP event handling,2 Build,5,2026-11-13,2026-11-19,A10SS+8d,S3,false
-A12,Build the host console for launching and controlling live quizzes,2 Build,5,2026-11-20,2026-11-26,A11,S4,false
-A13,Build the responsive student play page and answer submission flow,2 Build,5,2026-11-20,2026-11-26,A11,S3,false
-M2,MVP session runs end to end,2 Build,0,2026-11-26,2026-11-26,A10;A11;A12;A13,,true
-A14,Implement automatic scoring and the live leaderboard,2 Build,5,2026-11-27,2026-12-03,A10;A13,S2,false
-A15,Implement session results analytics and CSV PDF export,2 Build,4,2026-12-02,2026-12-07,A14FS-2d,S2,false
-A16,Integrate the application and execute functional and end-to-end tests,3 Verify and pilot,6,2026-12-08,2026-12-15,A05;A07;A12;A13;A14;A15,S1;S2;S3;S4,false
-A17,Complete security regression and browser compatibility hardening,3 Verify and pilot,5,2026-12-16,2026-12-22,A16,S1;S2;S3;S4,false
-A18,Run the 100-student simulated load and latency test,3 Verify and pilot,6,2026-12-23,2026-12-30,A17,S1;S2;S3;S4,false
-A19,Deploy the release candidate to the departmental VPS,3 Verify and pilot,4,2026-12-31,2027-01-05,A18,S2,false
-A20,Conduct the pilot rehearsal and verify the complete session workflow,3 Verify and pilot,3,2027-01-06,2027-01-08,A19,S1;S2;S3;S4,false
-A21,Complete the facilitator guide and pilot readiness checklist,3 Verify and pilot,3,2027-01-06,2027-01-08,A20FF,Lecturer,false
-M3,Ready for pilot,3 Verify and pilot,0,2027-01-08,2027-01-08,A18;A19;A20;A21,,true
-A22,Run the live pilot with 50 students and export the results,3 Verify and pilot,2,2027-01-16,2027-01-19,A20FS+5d;A21FS+5d,Lecturer;S1;S2;S3;S4,false
-M4,Pilot done,3 Verify and pilot,0,2027-01-19,2027-01-19,A22,,true
+id,name,phase,duration_days,start,finish,predecessors,resources,is_milestone,critical
+A01,Write and obtain approval for the project charter,1 Plan,4,2026-09-28,2026-10-01,,Lecturer,false,Y
+A02,Prepare the integrated project plan and schedule baseline,1 Plan,5,2026-10-02,2026-10-08,A01,Lecturer;S1;S2;S3;S4,false,Y
+M1,Plan approved,1 Plan,0,2026-10-08,2026-10-08,A02,,true,Y
+A03,Configure the source repository and continuous integration pipeline,2 Build,3,2026-10-09,2026-10-13,A02,S2,false,Y
+A04,Design the database schema and create versioned migrations,2 Build,6,2026-10-14,2026-10-21,A03,S1,false,Y
+A05,Implement user registration login and role-based authentication,2 Build,7,2026-10-22,2026-10-30,A04,S3,false,N
+A06,Implement quiz creation and question management REST endpoints,2 Build,5,2026-10-22,2026-10-28,A04,S2,false,N
+A07,Build the quiz editor pages against the agreed API contract,2 Build,6,2026-10-27,2026-11-03,A06SS+3d,S4,false,N
+A08,Design the live-session state machine and event contracts,2 Build,3,2026-10-22,2026-10-26,A04,S1,false,Y
+A09,Implement SessionRegistry and joining sessions by six-character code,2 Build,5,2026-10-27,2026-11-02,A08,S1,false,Y
+A10,Implement authoritative question opening closing and server-side timer,2 Build,7,2026-11-03,2026-11-11,A09,S1,false,Y
+A11,Implement the WebSocket client library and STOMP event handling,2 Build,5,2026-11-13,2026-11-19,A10SS+8d,S3,false,Y
+A12,Build the host console for launching and controlling live quizzes,2 Build,5,2026-11-20,2026-11-26,A11,S4,false,N
+A13,Build the responsive student play page and answer submission flow,2 Build,5,2026-11-20,2026-11-26,A11,S3,false,Y
+M2,MVP session runs end to end,2 Build,0,2026-11-26,2026-11-26,A10;A11;A12;A13,,true,Y
+A14,Implement automatic scoring and the live leaderboard,2 Build,5,2026-11-27,2026-12-03,A10;A13,S2,false,Y
+A15,Implement session results analytics and CSV PDF export,2 Build,4,2026-12-02,2026-12-07,A14FS-2d,S2,false,Y
+A16,Integrate the application and execute functional and end-to-end tests,3 Verify and pilot,6,2026-12-08,2026-12-15,A05;A07;A12;A13;A14;A15,S1;S2;S3;S4,false,Y
+A17,Complete security regression and browser compatibility hardening,3 Verify and pilot,5,2026-12-16,2026-12-22,A16,S1;S2;S3;S4,false,Y
+A18,Run the 100-student simulated load and latency test,3 Verify and pilot,6,2026-12-23,2026-12-30,A17,S1;S2;S3;S4,false,Y
+A19,Deploy the release candidate to the departmental VPS,3 Verify and pilot,4,2026-12-31,2027-01-05,A18,S2,false,Y
+A20,Conduct the pilot rehearsal and verify the complete session workflow,3 Verify and pilot,3,2027-01-06,2027-01-08,A19,S1;S2;S3;S4,false,Y
+A21,Complete the facilitator guide and pilot readiness checklist,3 Verify and pilot,3,2027-01-06,2027-01-08,A20FF,Lecturer,false,Y
+M3,Ready for pilot,3 Verify and pilot,0,2027-01-08,2027-01-08,A18;A19;A20;A21,,true,Y
+A22,Run the live pilot with 50 students and export the results,3 Verify and pilot,2,2027-01-18,2027-01-19,A20FS+5d;A21FS+5d,Lecturer;S1;S2;S3;S4,false,Y
+M4,Pilot done,3 Verify and pilot,0,2027-01-19,2027-01-19,A22,,true,Y

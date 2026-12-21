@@ -9,11 +9,11 @@
 
 ### Task 5
 
-- [ ] **T5.1** · Vathanak · `burnup.md` _(no blocker)_
-- [ ] **T5.2** · Vathanak · `sprint-plan.md` _(needs T3)_
-- [ ] **T5.3** · Ratana · `schedule-management-plan.md` _(needs T1, T2)_
+- [X] **T5.1** · Vathanak · `burnup.md` _(no blocker)_
+- [X] **T5.2** · Vathanak · `sprint-plan.md` _(needs T3)_
+- [X] **T5.3** · Ratana · `schedule-management-plan.md` _(needs T1, T2)_
 - [X] **T5.4** · Lyda · `baseline.csv`, `variance-report.md` _(needs T4)_
-- [ ] **T5.5** · Ratana · `README.md`, final check, MR _(needs all)_
+- [X] **T5.5** · Ratana · `README.md` _(needs all)_
 
 ### Challenge
 

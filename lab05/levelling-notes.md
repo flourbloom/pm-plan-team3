@@ -1,9 +1,9 @@
 # Levelling notes
 
-| # | Over-allocation | Option chosen | Float | End date |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | S1 22–30 Oct (A05 + A08/A09) | Reassign A05 from S1 to S3 (duration stays 7 d) | A05 has float (non-critical), unchanged | 2027-01-19, same |
-| 2 | S2 2–3 Dec (A14 + A15 overlap) | Keep as-is; intentional fast-track from `FS-2d` lead (results contract stable) | On critical path (0 d) | 2027-01-19, same |
+| # | Over-allocation                 | Option chosen                                                                    | Float                                   | End date         |
+| :- | :------------------------------ | :------------------------------------------------------------------------------- | :-------------------------------------- | :--------------- |
+| 1 | S1 22–30 Oct (A05 + A08/A09)   | Reassign A05 from S1 to S3 (duration stays 7 d)                                  | A05 has float (non-critical), unchanged | 2027-01-19, same |
+| 2 | S2 2–3 Dec (A14 + A15 overlap) | Keep as-is; intentional fast-track from `FS-2d` lead (results contract stable) | On critical path (0 d)                  | 2027-01-19, same |
 
 CPM check: ProjectLibre finish = 2027-01-19, Week 14 target = 2026-12-28 to 2027-01-01
   -> difference explained by: cumulative durations and serial dependencies across Build/Verify (plus the explicit 5-day PM reserve via `FS+5d` on A22); Effort-driven scheduling was disabled on multi-resource tasks (`A02`, `A16`, `A17`, `A18`, `A20`, `A22`) so durations match `estimates.csv`. External dependency `VPS` on `A19` is tracked outside ProjectLibre.
@@ -42,5 +42,6 @@ gantt
   A21 Facilitator guide    :a21, 2027-01-06, 3d
   M3 Ready for pilot       :milestone, m3, 2027-01-08, 0d
   Reserve 5 d              :res, 2027-01-11, 5d
-  A22 Live pilot           :crit, a22, 2027-01-16, 2d
+  A22 Live pilot           :crit, a22, 2027-01-18, 2d
   M4 Pilot done            :milestone, m4, 2027-01-19, 0d
+```
