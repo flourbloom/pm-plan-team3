@@ -1,0 +1,24 @@
+id,name,O,M,P,E,sigma,var,duration_days,people,effort_h
+A01,Write and obtain approval for the project charter,3,4,5,4.00,0.33,0.11,4,1,32
+A02,Prepare the integrated project plan and schedule baseline,4,5,8,5.33,0.67,0.44,5,4,160
+A03,Configure the source repository and continuous integration pipeline,2,3,5,3.17,0.50,0.25,3,1,24
+A04,Design the database schema and create versioned migrations,4,6,10,6.33,1.00,1.00,6,1,48
+A05,Implement user registration login and role-based authentication,4,6,11,6.50,1.17,1.36,7,1,56
+A06,Implement quiz creation and question management REST endpoints,3,5,8,5.17,0.83,0.69,5,1,40
+A07,Build the quiz editor pages against the agreed API contract,4,6,9,6.17,0.83,0.69,6,1,48
+A08,Design the live-session state machine and event contracts,2,3,5,3.17,0.50,0.25,3,1,24
+A09,Implement SessionRegistry and joining sessions by six-character code,4,5,8,5.33,0.67,0.44,5,1,40
+A10,Implement authoritative question opening closing and server-side timer,4,6,11,6.50,1.17,1.36,7,1,56
+A11,Implement the WebSocket client library and STOMP event handling,3,5,9,5.33,1.00,1.00,5,1,40
+A12,Build the host console for launching and controlling live quizzes,3,5,8,5.17,0.83,0.69,5,1,40
+A13,Build the responsive student play page and answer submission flow,4,5,8,5.33,0.67,0.44,5,1,40
+A14,Implement automatic scoring and the live leaderboard,3,5,8,5.17,0.83,0.69,5,1,40
+A15,Implement session results analytics and CSV PDF export,3,4,7,4.33,0.67,0.44,4,1,32
+A16,Integrate the application and execute functional and end-to-end tests,4,6,10,6.33,1.00,1.00,6,2,96
+A17,Complete security regression and browser compatibility hardening,3,5,9,5.33,1.00,1.00,5,2,80
+A18,Run the 100-student simulated load and latency test,3,5,11,5.67,1.33,1.78,6,2,96
+A19,Deploy the release candidate to the departmental VPS,2,4,7,4.17,0.83,0.69,4,1,32
+A20,Conduct the pilot rehearsal and verify the complete session workflow,2,3,5,3.17,0.50,0.25,3,4,96
+A21,Complete the facilitator guide and pilot readiness checklist,2,3,5,3.17,0.50,0.25,3,1,24
+A22,Run the live pilot with 50 students and export the results,1,2,4,2.17,0.50,0.25,2,4,64
+TOTAL,,,,,,,,,,1208

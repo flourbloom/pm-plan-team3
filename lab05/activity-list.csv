@@ -1,0 +1,23 @@
+id,name,work_package,predecessors,relationship,lag_days,owner,note
+A01,Write and obtain approval for the project charter,1.1.1,,FS,0,PM,Sponsor signs the charter and confirms the project objectives and pilot target
+A02,Prepare the integrated project plan and schedule baseline,1.1.2,A01,FS,0,PM,Plan v1.0 records scope schedule governance risks and the week 14 pilot target
+A03,Configure the source repository and continuous integration pipeline,1.2.1,A02,FS,0,S2,Main branch builds successfully and automated checks run on each pull request
+A04,Design the database schema and create versioned migrations,1.2.2,A03,FS,0,S1,Initial schema migrations apply cleanly to a fresh PostgreSQL database
+A05,Implement user registration login and role-based authentication,1.2.3,A04,FS,0,S1,Instructor and student accounts authenticate and receive the correct permissions
+A06,Implement quiz creation and question management REST endpoints,1.3.1,A04,FS,0,S2,API creates retrieves updates and validates multiple-choice quizzes
+A07,Build the quiz editor pages against the agreed API contract,1.3.2,A06,SS,3,S4,SS+3: frontend work starts three days after API implementation begins once the request and response contract is agreed
+A08,Design the live-session state machine and event contracts,1.4.1,A04,FS,0,S1,State diagram defines lobby question-open question-closed and finished states
+A09,Implement SessionRegistry and joining sessions by six-character code,1.4.1,A08,FS,0,S1,Host can create a session and a student can join using a valid code
+A10,Implement authoritative question opening closing and server-side timer,1.4.1,A09,FS,0,S1,Server opens and closes questions on schedule and rejects late answers consistently
+A11,Implement the WebSocket client library and STOMP event handling,1.4.2,A10,SS,8,S3,SS+8: client integration starts after the STOMP event contract is stable while server timer work continues
+A12,Build the host console for launching and controlling live quizzes,1.4.3,A11,FS,0,S4,Host can open a session launch a question and see its live status
+A13,Build the responsive student play page and answer submission flow,1.4.4,A11,FS,0,S3,Student can join a session view a question and submit an answer from a phone-sized browser
+A14,Implement automatic scoring and the live leaderboard,1.5.1,"A10,A13",FS,0,S2,Correct answers are scored by the server and leaderboard updates are broadcast to participants
+A15,Implement session results analytics and CSV PDF export,1.5.2,A14,FS,-2,S2,FS-2: export development starts two days before scoring finishes because the results data contract is agreed and stable
+A16,Integrate the application and execute functional and end-to-end tests,1.6.1,"A05,A07,A12,A13,A14,A15",FS,0,S2,Automated end-to-end tests verify instructor and student flows with recorded passing test evidence
+A17,Complete security regression and browser compatibility hardening,1.6.1,A16,FS,0,S1,No open critical defects remain and the application passes desktop and mobile browser checks
+A18,Run the 100-student simulated load and latency test,1.6.1,A17,FS,0,S2,Load-test report demonstrates the agreed concurrency target and records p95 message latency
+A19,Deploy the release candidate to the departmental VPS,1.6.2,"A18,VPS",FS,0,S2,External dependency: IT Operations must provision the VPS and provide deployment credentials; deployment health checks pass
+A20,Conduct the pilot rehearsal and verify the complete session workflow,1.6.2,A19,FS,0,S4,Rehearsal confirms host launch student joining timed answers scoring and result retrieval
+A21,Complete the facilitator guide and pilot readiness checklist,1.6.2,A20,FF,0,PM,FF: the guide is finalized to finish with the rehearsal so it includes the verified operating steps and recovery instructions
+A22,Run the live pilot with 50 students and export the results,1.6.3,"A20,A21",FS,5,PM,FS+5: five working days are held as an explicit PM-owned schedule reserve after readiness sign-off; 50 students complete a session and results are exported
