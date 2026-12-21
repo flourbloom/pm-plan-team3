@@ -19,4 +19,33 @@
 - At 25 points per sprint: 120 / 25 = 4.8, rounded up to **5 sprints**; completion in **week 12**.
 - At 20 points per sprint: 120 / 20 = **6 sprints**; completion in **week 14**.
 
-**MVP milestone M2 (week 10):** **Planned to hold.** Its required activities A10–A13 are scheduled by the end of Sprint 4 (week 10). This is a sprint-plan target and depends on completing their predecessor work on time.
+**MVP milestone M2 (week 10):** **Planned to hold.** Its required activities A10–A13 are scheduled by the end of Sprint 4 (week 10) in the hybrid sprint buckets. However, under the **uncompressed 82-working-day CPM baseline** (`cpm-table.csv`), several activities have an `ES` later than their target sprint window (see table below).
+
+## ES alignment check (against Task 3 `cpm-table.csv`)
+
+Every build activity (`A03`–`A18`) appears in exactly one sprint above. Under the uncompressed 82-working-day baseline (`day 0 = Mon 28 Sep 2026`, 5 working days per week), four build activities and three pilot activities cannot start inside their target hybrid sprint window without schedule compression:
+
+| Activity | Assigned sprint | Sprint day window | Task 3 `ES` (day) | `ES` status |
+| --- | --- | --- | ---: | --- |
+| A03 | Sprint 1 (wks 3–4) | 10–19 | 9 | OK (ready before Sprint 1) |
+| A04 | Sprint 1 (wks 3–4) | 10–19 | 12 | OK |
+| A05 | Sprint 1 (wks 3–4) | 10–19 | 18 | OK |
+| A06 | Sprint 1 (wks 3–4) | 10–19 | 18 | OK |
+| A08 | Sprint 1 (wks 3–4) | 10–19 | 18 | OK |
+| A09 | Sprint 1 (wks 3–4) | 10–19 | 21 | **Conflict (+1 d into Sprint 2)** |
+| A10 | Sprint 1 (wks 3–4) | 10–19 | 26 | **Conflict (+6 d into Sprint 2)** |
+| A07 | Sprint 2 (wks 5–6) | 20–29 | 21 | OK |
+| A11 | Sprint 2 (wks 5–6) | 20–29 | 34 | **Conflict (+4 d into Sprint 3)** |
+| A12 | Sprint 3 (wks 7–8) | 30–39 | 39 | OK (starts last day of Sprint 3) |
+| A13 | Sprint 3 (wks 7–8) | 30–39 | 39 | OK (starts last day of Sprint 3) |
+| A14 | Sprint 4 (wks 9–10) | 40–49 | 44 | OK |
+| A15 | Sprint 4 (wks 9–10) | 40–49 | 47 | OK |
+| A16 | Sprint 5 (wks 11–12) | 50–59 | 51 | OK |
+| A17 | Sprint 5 (wks 11–12) | 50–59 | 57 | OK |
+| A18 | Sprint 5 (wks 11–12) | 50–59 | 62 | **Conflict (+2 d into week 13)** |
+| A19 | Pilot fortnight (wks 13–14) | 60–69 | 68 | OK |
+| A20 | Pilot fortnight (wks 13–14) | 60–69 | 72 | **Conflict (+2 d into week 15)** |
+| A21 | Pilot fortnight (wks 13–14) | 60–69 | 72 | **Conflict (+2 d into week 15)** |
+| A22 | Pilot fortnight (wks 13–14) | 60–69 | 80 | **Conflict (+10 d into week 17)** |
+
+Resolving these conflicts requires either sponsor-approved compression (`challenge/compression.csv`, 82 d → 60 d) or extending the sprint calendar beyond week 14 (`challenge/memo.md`).
