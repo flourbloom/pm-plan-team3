@@ -2,14 +2,14 @@
 
 ### Task 1–4
 
-- [ ] **T1** · Lyda · `rates.csv`, `cost-management-plan.md` (§1–2) _(no blocker)_
+- [X] **T1** · Lyda · `rates.csv`, `cost-management-plan.md` (§1–2) _(no blocker)_
 - [X] **T2** · Ratana · `estimate.csv`, `estimate.xlsx` (`estimate`, `rollup`), `estimate-summary.md` _(needs T1)_
 - [X] **T3** · Ratana · `cost-baseline.csv`, `estimate.xlsx` (`reserves`), `baseline.md`, `s-curve.png` _(needs T2)_
 - [ ] **T4** · Vathanak · `estimate.xlsx` (`ev-detail`), `evm.csv`, `evm-status.md` _(needs T3)_
 
 ### Task 5
 
-- [ ] **T5.1** · Lyda · `estimate.xlsx` (`tco`), `tco-business-case.md` _(needs T2)_
+- [X] **T5.1** · Lyda · `estimate.xlsx` (`tco`), `tco-business-case.md` _(needs T2)_
 - [ ] **T5.2** · Lyda · `cost-management-plan.md` (§3–6) _(needs T1, T3, T4)_
 - [ ] **T5.3** · Ratana · `README.md` _(needs all)_
 
