@@ -1,0 +1,36 @@
+﻿ID,WBS,Activity,Resource,Hours,Rate,Labour,NonLabour,Total,Weeks
+A01,2,Repository and Maven project on Spring Boot 4.1,Student,6,5,30,0,30,1
+A02,2,Docker Compose with PostgreSQL and Flyway V1,Student,8,5,40,0,40,1
+A03,2,CI workflow and Actuator health,Student,10,5,50,0,50,1
+A04,3,User entity and registration,Student,16,5,80,0,80,2
+A05,3,JWT filter and role checks,Student,20,5,100,0,100,2
+A06,3,Login and register pages,Student,12,5,60,0,60,2
+A07,4,Quiz and Question entities with validation,Student,16,5,80,0,80,3-4
+A08,4,Quiz CRUD service and repository,Student,24,5,120,0,120,3-4
+A09,4,Question authoring and answer validation,Student,28,5,140,0,140,3-4
+A10,4,Quiz authoring interface and form checks,Student,28,5,140,0,140,3-4
+A11,5,Live session creation and joining,Student,30,5,150,0,150,5-6
+A12,5,WebSocket session registry and messaging,Student,30,5,150,0,150,5-6
+A13,5,Real-time question delivery and responses,Student,30,5,150,0,150,5-6
+A14,5,Host controls and participant status,Student,30,5,150,0,150,5-6
+A15,6,Scoring rules and answer evaluation,Student,16,5,80,0,80,7
+A16,6,Leaderboard calculation and ranking,Student,20,5,100,0,100,7
+A17,6,Scoring tests and result persistence,Student,20,5,100,0,100,7
+A18,7,Results API and analytics aggregation,Student,16,5,80,0,80,8
+A19,7,Analytics dashboard page,Student,16,5,80,0,80,8
+A20,7,CSV export and analytics validation,Student,16,5,80,0,80,8
+A21,8,Notification service and UI polish,Student,16,5,80,0,80,9
+A22,8,Media support and question presentation,Student,18,5,90,0,90,10
+A23,8,Chat and stretch-feature integration,Student,18,5,90,0,90,10
+A24,9,Unit and integration test suite,Student,16,5,80,0,80,11-12
+A25,9,Load testing and performance fixes,Student,16,5,80,0,80,11-12
+A26,9,Security and regression hardening,Student,16,5,80,0,80,11-12
+A27,9,User acceptance testing and defect fixes,Student,16,5,80,0,80,11-12
+A28,10,User and lecturer documentation,Student,12,5,60,0,60,13
+A29,10,Deployment and pilot preparation,Student,14,5,70,0,70,14
+A30,10,Pilot execution with 50 students and review,Student,14,5,70,0,70,14
+P01,1,Weekly supervision and status meeting,Lecturer,28,20,560,0,560,1-14
+P02,1,Weekly stand-ups (0.5 h x 4 students x 14),Student,28,5,140,0,140,1-14
+N01,11,Linode 4 GB VPS (4 monthly bills),Cash,0,0,0,100,100,"1,5,9,13"
+N02,11,Domain gicitc.com,Cash,0,0,0,15,15,1
+N03,11,Paid tools (icon set and load-test credit),Cash,0,0,0,45,45,3
