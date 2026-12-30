@@ -10,7 +10,7 @@
 ### Task 5
 
 - [X] **T5.1** · Lyda · `estimate.xlsx` (`tco`), `tco-business-case.md` _(needs T2)_
-- [ ] **T5.2** · Lyda · `cost-management-plan.md` (§3–6) _(needs T1, T3, T4)_
+- [X] **T5.2** · Lyda · `cost-management-plan.md` (§3–6) _(needs T1, T3, T4)_
 - [ ] **T5.3** · Ratana · `README.md` _(needs all)_
 
 ### Challenge
