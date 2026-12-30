@@ -7,6 +7,7 @@ Week,PV,EV,AC,SV,CV,SPI,CPI,EAC,ETC,TCPI
 6,1850,1433,1643,=C7-B7,=C7-D7,=C7/B7,=C7/D7,=3600/H7,=I7-D7,=(3600-C7)/(3600-D7)
 7,2180,1706,1971,=C8-B8,=C8-D8,=C8/B8,=C8/D8,=3600/H8,=I8-D8,=(3600-C8)/(3600-D8)
 8,2470,1980,2300,=C9-B9,=C9-D9,=C9/B9,=C9/D9,=3600/H9,=I9-D9,=(3600-C9)/(3600-D9)
+9,2625,2240,2800,=C10-B10,=C10-D10,=C10/B10,=C10/D10,=3600/H10,=I10-D10,=(3600-C10)/(3600-D10)
 
 ev-detail sheet, week 8 (reference budgets)
 Element            Budget  Rule        Status        EV      Actual   AC
